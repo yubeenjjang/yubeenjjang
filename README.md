@@ -2,14 +2,13 @@
 
 ### AI · Backend Developer
 
-Python을 기반으로 백엔드 개발을 학습하며,  
-**LLM · AI Agent · Multi-Agent · RAG · MCP** 기술을 활용한 AI 서비스를 개발하고 있습니다.
+Python을 기반으로 백엔드 개발을 학습하며
+외부 API 연동, 데이터베이스 관리, Linux 기반 개발 환경 구성 및
+AI 기술을 활용한 서비스 개발을 경험하고 있습니다.
 
-단일 AI Agent부터 멀티 에이전트 오케스트레이션까지 다양한 프로젝트를 경험하며,  
-AI 기능 구현뿐 아니라 **시스템 설계, 에이전트 협업, 장애 대응 및 서비스 운영**에도 관심을 가지고 있습니다.
 
-사용자에게 실질적인 가치를 제공하는 AI 서비스를 직접 설계하고 구현할 수 있는 **AI 백엔드 개발자**로 성장하는 것이 목표입니다.
-
+팀원들과 의견을 나누고 함께 해결책을 찾아가며
+누군가에게 필요한 서비스를 만드는 과정에 가치를 두고 있습니다.
 <br/>
 
 ## 🛠 Tech Stack
@@ -39,15 +38,30 @@ AI 기능 구현뿐 아니라 **시스템 설계, 에이전트 협업, 장애 �
 
 ## 📂 Projects
 
+### 👶 베베온 (BebeOn)
+
+**0~36개월 영유아 보호자를 위한 AI 육아 도우미 서비스**
+
+단일 AI Agent와 MCP Server를 활용하여
+육아 기록 관리, 맞춤형 육아 정보 검색,
+의료기관 검색 및 음성 기반 상호작용을 지원하는 서비스입니다.
+
+**Tech:** Python · FastAPI · PostgreSQL · Redis · AI Agent · MCP · RAG · Multimodal AI
+
+[🔗 GitHub Repository](https://github.com/yubeenjjang/aio-01-p2-team3) |
+[🔗 Original Team Repository](https://github.com/jyeyeyej/team3_AI_Baby_Care_Assistant)
+
+<br/>
+
 ### 📈 모매매 (MoMaeMae)
 
 **멀티 AI Agent 기반 투자 분석 및 모의 자동매매 서비스**
 
-AI Agent가 주식 시장·재무·뉴스 데이터를 분석하고, 투자 리포트를 생성해 사용자의 투자 판단을 지원하는 서비스입니다.
+AI Agent가 주식 시장·재무·뉴스 데이터를 분석하고,
+투자 리포트를 생성해 사용자의 투자 판단을 지원하는 서비스입니다.
 
-사용자가 AI 리포트를 검토하고 매매 계획을 활성화하면 모의 자동매매로 연결됩니다.
-
-
+사용자가 AI 리포트를 검토하고 매매 계획을 활성화하면
+모의 자동매매로 연결됩니다.
 
 **Tech:** Python · Django · Multi-Agent · YAML · PostgreSQL · Docker
 
@@ -55,24 +69,13 @@ AI Agent가 주식 시장·재무·뉴스 데이터를 분석하고, 투자 리�
 
 <br/>
 
-### 👶 베베온 (BebeOn)
-
-**0~36개월 영유아 보호자를 위한 AI 육아 도우미 서비스**
-
-단일 AI Agent와 MCP Server를 활용하여 육아 기록 관리부터 정보 검색까지 지원하는 서비스입니다.
-
-
-**Tech:** Python · FastAPI · AI Agent · MCP · RAG · Multimodal AI
-
-[🔗 GitHub Repository](https://github.com/yubeenjjang/aio-01-p2-team3)
-
-<br/>
-
 ### 📚 오케퐁터디
 
 **AI 기반 학습 분석 및 멀티턴 학습 코칭 서비스**
 
-학습 기록과 스터디 활동을 관리하고, AI를 활용해 개인별 학습 분석과 코칭을 제공하는 웹 서비스입니다.
-
+학습 기록과 스터디 활동을 관리하고,
+AI를 활용해 개인별 학습 분석과 코칭을 제공하는 웹 서비스입니다.
 
 [🔗 GitHub Repository](https://github.com/yubeenjjang/aio-01-p1-team3)
+
+<br/>
